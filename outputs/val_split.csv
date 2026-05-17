@@ -1,0 +1,351 @@
+filepath,filename,class_code,class_name,label,split
+dataset/sax/sax_502.wav,sax_502,sax,Saxophone,3,val
+dataset/pia/pia_646.wav,pia_646,pia,Piano,2,val
+dataset/vio/vio_570.wav,vio_570,vio,Violin,4,val
+dataset/vio/vio_366.wav,vio_366,vio,Violin,4,val
+dataset/gac/gac_648.wav,gac_648,gac,Acoustic Guitar,1,val
+dataset/gac/gac_41.wav,gac_41,gac,Acoustic Guitar,1,val
+dataset/gac/gac_171.wav,gac_171,gac,Acoustic Guitar,1,val
+dataset/pia/pia_9.wav,pia_9,pia,Piano,2,val
+dataset/vio/vio_353.wav,vio_353,vio,Violin,4,val
+dataset/flu/flu_451.wav,flu_451,flu,Flute,0,val
+dataset/gac/gac_195.wav,gac_195,gac,Acoustic Guitar,1,val
+dataset/sax/sax_601.wav,sax_601,sax,Saxophone,3,val
+dataset/gac/gac_46.wav,gac_46,gac,Acoustic Guitar,1,val
+dataset/vio/vio_135.wav,vio_135,vio,Violin,4,val
+dataset/sax/sax_192.wav,sax_192,sax,Saxophone,3,val
+dataset/pia/pia_317.wav,pia_317,pia,Piano,2,val
+dataset/sax/sax_23.wav,sax_23,sax,Saxophone,3,val
+dataset/sax/sax_152.wav,sax_152,sax,Saxophone,3,val
+dataset/gac/gac_229.wav,gac_229,gac,Acoustic Guitar,1,val
+dataset/flu/flu_348.wav,flu_348,flu,Flute,0,val
+dataset/flu/flu_429.wav,flu_429,flu,Flute,0,val
+dataset/flu/flu_280.wav,flu_280,flu,Flute,0,val
+dataset/sax/sax_604.wav,sax_604,sax,Saxophone,3,val
+dataset/vio/vio_289.wav,vio_289,vio,Violin,4,val
+dataset/pia/pia_25.wav,pia_25,pia,Piano,2,val
+dataset/pia/pia_582.wav,pia_582,pia,Piano,2,val
+dataset/sax/sax_511.wav,sax_511,sax,Saxophone,3,val
+dataset/gac/gac_565.wav,gac_565,gac,Acoustic Guitar,1,val
+dataset/pia/pia_21.wav,pia_21,pia,Piano,2,val
+dataset/vio/vio_582.wav,vio_582,vio,Violin,4,val
+dataset/pia/pia_564.wav,pia_564,pia,Piano,2,val
+dataset/pia/pia_216.wav,pia_216,pia,Piano,2,val
+dataset/gac/gac_461.wav,gac_461,gac,Acoustic Guitar,1,val
+dataset/pia/pia_241.wav,pia_241,pia,Piano,2,val
+dataset/sax/sax_621.wav,sax_621,sax,Saxophone,3,val
+dataset/vio/vio_664.wav,vio_664,vio,Violin,4,val
+dataset/sax/sax_679.wav,sax_679,sax,Saxophone,3,val
+dataset/vio/vio_563.wav,vio_563,vio,Violin,4,val
+dataset/pia/pia_132.wav,pia_132,pia,Piano,2,val
+dataset/gac/gac_411.wav,gac_411,gac,Acoustic Guitar,1,val
+dataset/sax/sax_691.wav,sax_691,sax,Saxophone,3,val
+dataset/gac/gac_68.wav,gac_68,gac,Acoustic Guitar,1,val
+dataset/pia/pia_652.wav,pia_652,pia,Piano,2,val
+dataset/pia/pia_82.wav,pia_82,pia,Piano,2,val
+dataset/gac/gac_396.wav,gac_396,gac,Acoustic Guitar,1,val
+dataset/flu/flu_692.wav,flu_692,flu,Flute,0,val
+dataset/gac/gac_144.wav,gac_144,gac,Acoustic Guitar,1,val
+dataset/flu/flu_243.wav,flu_243,flu,Flute,0,val
+dataset/flu/flu_102.wav,flu_102,flu,Flute,0,val
+dataset/gac/gac_96.wav,gac_96,gac,Acoustic Guitar,1,val
+dataset/sax/sax_371.wav,sax_371,sax,Saxophone,3,val
+dataset/vio/vio_447.wav,vio_447,vio,Violin,4,val
+dataset/gac/gac_673.wav,gac_673,gac,Acoustic Guitar,1,val
+dataset/vio/vio_112.wav,vio_112,vio,Violin,4,val
+dataset/flu/flu_551.wav,flu_551,flu,Flute,0,val
+dataset/gac/gac_567.wav,gac_567,gac,Acoustic Guitar,1,val
+dataset/pia/pia_454.wav,pia_454,pia,Piano,2,val
+dataset/pia/pia_412.wav,pia_412,pia,Piano,2,val
+dataset/sax/sax_411.wav,sax_411,sax,Saxophone,3,val
+dataset/pia/pia_181.wav,pia_181,pia,Piano,2,val
+dataset/sax/sax_249.wav,sax_249,sax,Saxophone,3,val
+dataset/flu/flu_381.wav,flu_381,flu,Flute,0,val
+dataset/vio/vio_186.wav,vio_186,vio,Violin,4,val
+dataset/flu/flu_22.wav,flu_22,flu,Flute,0,val
+dataset/pia/pia_124.wav,pia_124,pia,Piano,2,val
+dataset/gac/gac_413.wav,gac_413,gac,Acoustic Guitar,1,val
+dataset/sax/sax_439.wav,sax_439,sax,Saxophone,3,val
+dataset/pia/pia_616.wav,pia_616,pia,Piano,2,val
+dataset/pia/pia_154.wav,pia_154,pia,Piano,2,val
+dataset/pia/pia_86.wav,pia_86,pia,Piano,2,val
+dataset/flu/flu_157.wav,flu_157,flu,Flute,0,val
+dataset/flu/flu_64.wav,flu_64,flu,Flute,0,val
+dataset/gac/gac_191.wav,gac_191,gac,Acoustic Guitar,1,val
+dataset/vio/vio_598.wav,vio_598,vio,Violin,4,val
+dataset/gac/gac_294.wav,gac_294,gac,Acoustic Guitar,1,val
+dataset/sax/sax_98.wav,sax_98,sax,Saxophone,3,val
+dataset/vio/vio_491.wav,vio_491,vio,Violin,4,val
+dataset/pia/pia_610.wav,pia_610,pia,Piano,2,val
+dataset/gac/gac_92.wav,gac_92,gac,Acoustic Guitar,1,val
+dataset/gac/gac_30.wav,gac_30,gac,Acoustic Guitar,1,val
+dataset/vio/vio_527.wav,vio_527,vio,Violin,4,val
+dataset/gac/gac_157.wav,gac_157,gac,Acoustic Guitar,1,val
+dataset/gac/gac_660.wav,gac_660,gac,Acoustic Guitar,1,val
+dataset/sax/sax_243.wav,sax_243,sax,Saxophone,3,val
+dataset/flu/flu_325.wav,flu_325,flu,Flute,0,val
+dataset/vio/vio_27.wav,vio_27,vio,Violin,4,val
+dataset/pia/pia_224.wav,pia_224,pia,Piano,2,val
+dataset/sax/sax_568.wav,sax_568,sax,Saxophone,3,val
+dataset/gac/gac_263.wav,gac_263,gac,Acoustic Guitar,1,val
+dataset/sax/sax_82.wav,sax_82,sax,Saxophone,3,val
+dataset/pia/pia_624.wav,pia_624,pia,Piano,2,val
+dataset/sax/sax_142.wav,sax_142,sax,Saxophone,3,val
+dataset/sax/sax_280.wav,sax_280,sax,Saxophone,3,val
+dataset/vio/vio_626.wav,vio_626,vio,Violin,4,val
+dataset/gac/gac_51.wav,gac_51,gac,Acoustic Guitar,1,val
+dataset/pia/pia_400.wav,pia_400,pia,Piano,2,val
+dataset/flu/flu_688.wav,flu_688,flu,Flute,0,val
+dataset/flu/flu_188.wav,flu_188,flu,Flute,0,val
+dataset/pia/pia_421.wav,pia_421,pia,Piano,2,val
+dataset/flu/flu_603.wav,flu_603,flu,Flute,0,val
+dataset/flu/flu_609.wav,flu_609,flu,Flute,0,val
+dataset/flu/flu_318.wav,flu_318,flu,Flute,0,val
+dataset/sax/sax_636.wav,sax_636,sax,Saxophone,3,val
+dataset/gac/gac_182.wav,gac_182,gac,Acoustic Guitar,1,val
+dataset/sax/sax_77.wav,sax_77,sax,Saxophone,3,val
+dataset/flu/flu_528.wav,flu_528,flu,Flute,0,val
+dataset/sax/sax_50.wav,sax_50,sax,Saxophone,3,val
+dataset/vio/vio_628.wav,vio_628,vio,Violin,4,val
+dataset/flu/flu_294.wav,flu_294,flu,Flute,0,val
+dataset/vio/vio_49.wav,vio_49,vio,Violin,4,val
+dataset/gac/gac_427.wav,gac_427,gac,Acoustic Guitar,1,val
+dataset/pia/pia_573.wav,pia_573,pia,Piano,2,val
+dataset/vio/vio_105.wav,vio_105,vio,Violin,4,val
+dataset/vio/vio_607.wav,vio_607,vio,Violin,4,val
+dataset/flu/flu_24.wav,flu_24,flu,Flute,0,val
+dataset/sax/sax_437.wav,sax_437,sax,Saxophone,3,val
+dataset/pia/pia_428.wav,pia_428,pia,Piano,2,val
+dataset/gac/gac_146.wav,gac_146,gac,Acoustic Guitar,1,val
+dataset/pia/pia_590.wav,pia_590,pia,Piano,2,val
+dataset/pia/pia_206.wav,pia_206,pia,Piano,2,val
+dataset/flu/flu_471.wav,flu_471,flu,Flute,0,val
+dataset/vio/vio_302.wav,vio_302,vio,Violin,4,val
+dataset/flu/flu_181.wav,flu_181,flu,Flute,0,val
+dataset/sax/sax_531.wav,sax_531,sax,Saxophone,3,val
+dataset/flu/flu_523.wav,flu_523,flu,Flute,0,val
+dataset/vio/vio_259.wav,vio_259,vio,Violin,4,val
+dataset/gac/gac_503.wav,gac_503,gac,Acoustic Guitar,1,val
+dataset/vio/vio_483.wav,vio_483,vio,Violin,4,val
+dataset/flu/flu_586.wav,flu_586,flu,Flute,0,val
+dataset/vio/vio_441.wav,vio_441,vio,Violin,4,val
+dataset/vio/vio_503.wav,vio_503,vio,Violin,4,val
+dataset/pia/pia_229.wav,pia_229,pia,Piano,2,val
+dataset/gac/gac_492.wav,gac_492,gac,Acoustic Guitar,1,val
+dataset/pia/pia_69.wav,pia_69,pia,Piano,2,val
+dataset/vio/vio_35.wav,vio_35,vio,Violin,4,val
+dataset/pia/pia_515.wav,pia_515,pia,Piano,2,val
+dataset/vio/vio_579.wav,vio_579,vio,Violin,4,val
+dataset/flu/flu_41.wav,flu_41,flu,Flute,0,val
+dataset/sax/sax_659.wav,sax_659,sax,Saxophone,3,val
+dataset/flu/flu_81.wav,flu_81,flu,Flute,0,val
+dataset/pia/pia_116.wav,pia_116,pia,Piano,2,val
+dataset/flu/flu_553.wav,flu_553,flu,Flute,0,val
+dataset/sax/sax_237.wav,sax_237,sax,Saxophone,3,val
+dataset/flu/flu_285.wav,flu_285,flu,Flute,0,val
+dataset/sax/sax_497.wav,sax_497,sax,Saxophone,3,val
+dataset/gac/gac_689.wav,gac_689,gac,Acoustic Guitar,1,val
+dataset/sax/sax_496.wav,sax_496,sax,Saxophone,3,val
+dataset/vio/vio_140.wav,vio_140,vio,Violin,4,val
+dataset/pia/pia_39.wav,pia_39,pia,Piano,2,val
+dataset/vio/vio_275.wav,vio_275,vio,Violin,4,val
+dataset/flu/flu_635.wav,flu_635,flu,Flute,0,val
+dataset/vio/vio_536.wav,vio_536,vio,Violin,4,val
+dataset/flu/flu_295.wav,flu_295,flu,Flute,0,val
+dataset/flu/flu_491.wav,flu_491,flu,Flute,0,val
+dataset/pia/pia_507.wav,pia_507,pia,Piano,2,val
+dataset/sax/sax_75.wav,sax_75,sax,Saxophone,3,val
+dataset/sax/sax_481.wav,sax_481,sax,Saxophone,3,val
+dataset/flu/flu_317.wav,flu_317,flu,Flute,0,val
+dataset/flu/flu_341.wav,flu_341,flu,Flute,0,val
+dataset/sax/sax_168.wav,sax_168,sax,Saxophone,3,val
+dataset/pia/pia_482.wav,pia_482,pia,Piano,2,val
+dataset/pia/pia_458.wav,pia_458,pia,Piano,2,val
+dataset/sax/sax_435.wav,sax_435,sax,Saxophone,3,val
+dataset/gac/gac_531.wav,gac_531,gac,Acoustic Guitar,1,val
+dataset/gac/gac_205.wav,gac_205,gac,Acoustic Guitar,1,val
+dataset/pia/pia_268.wav,pia_268,pia,Piano,2,val
+dataset/vio/vio_214.wav,vio_214,vio,Violin,4,val
+dataset/flu/flu_54.wav,flu_54,flu,Flute,0,val
+dataset/sax/sax_150.wav,sax_150,sax,Saxophone,3,val
+dataset/gac/gac_119.wav,gac_119,gac,Acoustic Guitar,1,val
+dataset/vio/vio_64.wav,vio_64,vio,Violin,4,val
+dataset/vio/vio_613.wav,vio_613,vio,Violin,4,val
+dataset/gac/gac_211.wav,gac_211,gac,Acoustic Guitar,1,val
+dataset/sax/sax_311.wav,sax_311,sax,Saxophone,3,val
+dataset/pia/pia_554.wav,pia_554,pia,Piano,2,val
+dataset/flu/flu_508.wav,flu_508,flu,Flute,0,val
+dataset/pia/pia_359.wav,pia_359,pia,Piano,2,val
+dataset/vio/vio_497.wav,vio_497,vio,Violin,4,val
+dataset/vio/vio_612.wav,vio_612,vio,Violin,4,val
+dataset/flu/flu_541.wav,flu_541,flu,Flute,0,val
+dataset/vio/vio_454.wav,vio_454,vio,Violin,4,val
+dataset/gac/gac_137.wav,gac_137,gac,Acoustic Guitar,1,val
+dataset/gac/gac_502.wav,gac_502,gac,Acoustic Guitar,1,val
+dataset/flu/flu_630.wav,flu_630,flu,Flute,0,val
+dataset/gac/gac_169.wav,gac_169,gac,Acoustic Guitar,1,val
+dataset/flu/flu_460.wav,flu_460,flu,Flute,0,val
+dataset/flu/flu_216.wav,flu_216,flu,Flute,0,val
+dataset/gac/gac_166.wav,gac_166,gac,Acoustic Guitar,1,val
+dataset/sax/sax_99.wav,sax_99,sax,Saxophone,3,val
+dataset/flu/flu_13.wav,flu_13,flu,Flute,0,val
+dataset/vio/vio_65.wav,vio_65,vio,Violin,4,val
+dataset/vio/vio_359.wav,vio_359,vio,Violin,4,val
+dataset/sax/sax_687.wav,sax_687,sax,Saxophone,3,val
+dataset/vio/vio_679.wav,vio_679,vio,Violin,4,val
+dataset/vio/vio_700.wav,vio_700,vio,Violin,4,val
+dataset/flu/flu_660.wav,flu_660,flu,Flute,0,val
+dataset/sax/sax_533.wav,sax_533,sax,Saxophone,3,val
+dataset/vio/vio_52.wav,vio_52,vio,Violin,4,val
+dataset/flu/flu_535.wav,flu_535,flu,Flute,0,val
+dataset/pia/pia_386.wav,pia_386,pia,Piano,2,val
+dataset/flu/flu_527.wav,flu_527,flu,Flute,0,val
+dataset/pia/pia_485.wav,pia_485,pia,Piano,2,val
+dataset/pia/pia_542.wav,pia_542,pia,Piano,2,val
+dataset/gac/gac_559.wav,gac_559,gac,Acoustic Guitar,1,val
+dataset/vio/vio_450.wav,vio_450,vio,Violin,4,val
+dataset/flu/flu_63.wav,flu_63,flu,Flute,0,val
+dataset/pia/pia_235.wav,pia_235,pia,Piano,2,val
+dataset/sax/sax_63.wav,sax_63,sax,Saxophone,3,val
+dataset/vio/vio_75.wav,vio_75,vio,Violin,4,val
+dataset/flu/flu_110.wav,flu_110,flu,Flute,0,val
+dataset/vio/vio_696.wav,vio_696,vio,Violin,4,val
+dataset/pia/pia_696.wav,pia_696,pia,Piano,2,val
+dataset/gac/gac_371.wav,gac_371,gac,Acoustic Guitar,1,val
+dataset/pia/pia_440.wav,pia_440,pia,Piano,2,val
+dataset/vio/vio_443.wav,vio_443,vio,Violin,4,val
+dataset/gac/gac_264.wav,gac_264,gac,Acoustic Guitar,1,val
+dataset/pia/pia_339.wav,pia_339,pia,Piano,2,val
+dataset/flu/flu_681.wav,flu_681,flu,Flute,0,val
+dataset/sax/sax_164.wav,sax_164,sax,Saxophone,3,val
+dataset/vio/vio_662.wav,vio_662,vio,Violin,4,val
+dataset/gac/gac_479.wav,gac_479,gac,Acoustic Guitar,1,val
+dataset/sax/sax_658.wav,sax_658,sax,Saxophone,3,val
+dataset/vio/vio_416.wav,vio_416,vio,Violin,4,val
+dataset/pia/pia_395.wav,pia_395,pia,Piano,2,val
+dataset/sax/sax_65.wav,sax_65,sax,Saxophone,3,val
+dataset/sax/sax_275.wav,sax_275,sax,Saxophone,3,val
+dataset/vio/vio_246.wav,vio_246,vio,Violin,4,val
+dataset/gac/gac_105.wav,gac_105,gac,Acoustic Guitar,1,val
+dataset/pia/pia_147.wav,pia_147,pia,Piano,2,val
+dataset/pia/pia_226.wav,pia_226,pia,Piano,2,val
+dataset/gac/gac_449.wav,gac_449,gac,Acoustic Guitar,1,val
+dataset/gac/gac_435.wav,gac_435,gac,Acoustic Guitar,1,val
+dataset/pia/pia_23.wav,pia_23,pia,Piano,2,val
+dataset/flu/flu_568.wav,flu_568,flu,Flute,0,val
+dataset/sax/sax_196.wav,sax_196,sax,Saxophone,3,val
+dataset/gac/gac_207.wav,gac_207,gac,Acoustic Guitar,1,val
+dataset/vio/vio_166.wav,vio_166,vio,Violin,4,val
+dataset/pia/pia_398.wav,pia_398,pia,Piano,2,val
+dataset/vio/vio_28.wav,vio_28,vio,Violin,4,val
+dataset/vio/vio_437.wav,vio_437,vio,Violin,4,val
+dataset/vio/vio_500.wav,vio_500,vio,Violin,4,val
+dataset/flu/flu_10.wav,flu_10,flu,Flute,0,val
+dataset/sax/sax_348.wav,sax_348,sax,Saxophone,3,val
+dataset/gac/gac_678.wav,gac_678,gac,Acoustic Guitar,1,val
+dataset/flu/flu_615.wav,flu_615,flu,Flute,0,val
+dataset/gac/gac_129.wav,gac_129,gac,Acoustic Guitar,1,val
+dataset/vio/vio_533.wav,vio_533,vio,Violin,4,val
+dataset/pia/pia_61.wav,pia_61,pia,Piano,2,val
+dataset/gac/gac_67.wav,gac_67,gac,Acoustic Guitar,1,val
+dataset/gac/gac_153.wav,gac_153,gac,Acoustic Guitar,1,val
+dataset/flu/flu_45.wav,flu_45,flu,Flute,0,val
+dataset/vio/vio_649.wav,vio_649,vio,Violin,4,val
+dataset/gac/gac_560.wav,gac_560,gac,Acoustic Guitar,1,val
+dataset/vio/vio_121.wav,vio_121,vio,Violin,4,val
+dataset/gac/gac_70.wav,gac_70,gac,Acoustic Guitar,1,val
+dataset/sax/sax_672.wav,sax_672,sax,Saxophone,3,val
+dataset/flu/flu_607.wav,flu_607,flu,Flute,0,val
+dataset/pia/pia_334.wav,pia_334,pia,Piano,2,val
+dataset/sax/sax_35.wav,sax_35,sax,Saxophone,3,val
+dataset/vio/vio_127.wav,vio_127,vio,Violin,4,val
+dataset/sax/sax_387.wav,sax_387,sax,Saxophone,3,val
+dataset/sax/sax_388.wav,sax_388,sax,Saxophone,3,val
+dataset/vio/vio_689.wav,vio_689,vio,Violin,4,val
+dataset/gac/gac_160.wav,gac_160,gac,Acoustic Guitar,1,val
+dataset/gac/gac_422.wav,gac_422,gac,Acoustic Guitar,1,val
+dataset/flu/flu_476.wav,flu_476,flu,Flute,0,val
+dataset/sax/sax_522.wav,sax_522,sax,Saxophone,3,val
+dataset/pia/pia_495.wav,pia_495,pia,Piano,2,val
+dataset/sax/sax_107.wav,sax_107,sax,Saxophone,3,val
+dataset/gac/gac_322.wav,gac_322,gac,Acoustic Guitar,1,val
+dataset/vio/vio_301.wav,vio_301,vio,Violin,4,val
+dataset/sax/sax_676.wav,sax_676,sax,Saxophone,3,val
+dataset/sax/sax_297.wav,sax_297,sax,Saxophone,3,val
+dataset/flu/flu_377.wav,flu_377,flu,Flute,0,val
+dataset/sax/sax_287.wav,sax_287,sax,Saxophone,3,val
+dataset/vio/vio_295.wav,vio_295,vio,Violin,4,val
+dataset/gac/gac_14.wav,gac_14,gac,Acoustic Guitar,1,val
+dataset/pia/pia_563.wav,pia_563,pia,Piano,2,val
+dataset/sax/sax_689.wav,sax_689,sax,Saxophone,3,val
+dataset/pia/pia_438.wav,pia_438,pia,Piano,2,val
+dataset/flu/flu_271.wav,flu_271,flu,Flute,0,val
+dataset/gac/gac_656.wav,gac_656,gac,Acoustic Guitar,1,val
+dataset/gac/gac_34.wav,gac_34,gac,Acoustic Guitar,1,val
+dataset/flu/flu_637.wav,flu_637,flu,Flute,0,val
+dataset/sax/sax_143.wav,sax_143,sax,Saxophone,3,val
+dataset/pia/pia_620.wav,pia_620,pia,Piano,2,val
+dataset/pia/pia_313.wav,pia_313,pia,Piano,2,val
+dataset/flu/flu_548.wav,flu_548,flu,Flute,0,val
+dataset/flu/flu_484.wav,flu_484,flu,Flute,0,val
+dataset/gac/gac_446.wav,gac_446,gac,Acoustic Guitar,1,val
+dataset/gac/gac_63.wav,gac_63,gac,Acoustic Guitar,1,val
+dataset/vio/vio_291.wav,vio_291,vio,Violin,4,val
+dataset/gac/gac_556.wav,gac_556,gac,Acoustic Guitar,1,val
+dataset/pia/pia_637.wav,pia_637,pia,Piano,2,val
+dataset/pia/pia_370.wav,pia_370,pia,Piano,2,val
+dataset/flu/flu_452.wav,flu_452,flu,Flute,0,val
+dataset/flu/flu_194.wav,flu_194,flu,Flute,0,val
+dataset/sax/sax_557.wav,sax_557,sax,Saxophone,3,val
+dataset/gac/gac_194.wav,gac_194,gac,Acoustic Guitar,1,val
+dataset/vio/vio_44.wav,vio_44,vio,Violin,4,val
+dataset/flu/flu_242.wav,flu_242,flu,Flute,0,val
+dataset/gac/gac_187.wav,gac_187,gac,Acoustic Guitar,1,val
+dataset/gac/gac_121.wav,gac_121,gac,Acoustic Guitar,1,val
+dataset/gac/gac_463.wav,gac_463,gac,Acoustic Guitar,1,val
+dataset/vio/vio_138.wav,vio_138,vio,Violin,4,val
+dataset/vio/vio_433.wav,vio_433,vio,Violin,4,val
+dataset/sax/sax_148.wav,sax_148,sax,Saxophone,3,val
+dataset/flu/flu_571.wav,flu_571,flu,Flute,0,val
+dataset/vio/vio_244.wav,vio_244,vio,Violin,4,val
+dataset/sax/sax_286.wav,sax_286,sax,Saxophone,3,val
+dataset/pia/pia_30.wav,pia_30,pia,Piano,2,val
+dataset/sax/sax_506.wav,sax_506,sax,Saxophone,3,val
+dataset/sax/sax_509.wav,sax_509,sax,Saxophone,3,val
+dataset/pia/pia_201.wav,pia_201,pia,Piano,2,val
+dataset/flu/flu_526.wav,flu_526,flu,Flute,0,val
+dataset/vio/vio_192.wav,vio_192,vio,Violin,4,val
+dataset/gac/gac_614.wav,gac_614,gac,Acoustic Guitar,1,val
+dataset/flu/flu_84.wav,flu_84,flu,Flute,0,val
+dataset/sax/sax_321.wav,sax_321,sax,Saxophone,3,val
+dataset/sax/sax_335.wav,sax_335,sax,Saxophone,3,val
+dataset/vio/vio_290.wav,vio_290,vio,Violin,4,val
+dataset/vio/vio_197.wav,vio_197,vio,Violin,4,val
+dataset/flu/flu_509.wav,flu_509,flu,Flute,0,val
+dataset/vio/vio_158.wav,vio_158,vio,Violin,4,val
+dataset/pia/pia_586.wav,pia_586,pia,Piano,2,val
+dataset/sax/sax_130.wav,sax_130,sax,Saxophone,3,val
+dataset/gac/gac_222.wav,gac_222,gac,Acoustic Guitar,1,val
+dataset/sax/sax_562.wav,sax_562,sax,Saxophone,3,val
+dataset/flu/flu_446.wav,flu_446,flu,Flute,0,val
+dataset/flu/flu_457.wav,flu_457,flu,Flute,0,val
+dataset/sax/sax_95.wav,sax_95,sax,Saxophone,3,val
+dataset/vio/vio_297.wav,vio_297,vio,Violin,4,val
+dataset/sax/sax_174.wav,sax_174,sax,Saxophone,3,val
+dataset/pia/pia_68.wav,pia_68,pia,Piano,2,val
+dataset/pia/pia_404.wav,pia_404,pia,Piano,2,val
+dataset/pia/pia_568.wav,pia_568,pia,Piano,2,val
+dataset/sax/sax_423.wav,sax_423,sax,Saxophone,3,val
+dataset/flu/flu_383.wav,flu_383,flu,Flute,0,val
+dataset/sax/sax_518.wav,sax_518,sax,Saxophone,3,val
+dataset/flu/flu_249.wav,flu_249,flu,Flute,0,val
+dataset/pia/pia_645.wav,pia_645,pia,Piano,2,val
+dataset/vio/vio_16.wav,vio_16,vio,Violin,4,val
+dataset/pia/pia_345.wav,pia_345,pia,Piano,2,val
+dataset/gac/gac_445.wav,gac_445,gac,Acoustic Guitar,1,val
+dataset/gac/gac_619.wav,gac_619,gac,Acoustic Guitar,1,val
+dataset/pia/pia_195.wav,pia_195,pia,Piano,2,val
+dataset/gac/gac_612.wav,gac_612,gac,Acoustic Guitar,1,val
+dataset/flu/flu_434.wav,flu_434,flu,Flute,0,val
+dataset/pia/pia_324.wav,pia_324,pia,Piano,2,val
+dataset/sax/sax_697.wav,sax_697,sax,Saxophone,3,val

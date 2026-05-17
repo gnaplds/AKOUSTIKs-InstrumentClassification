@@ -16,11 +16,11 @@ The dataset contains **3,500 WAV audio clips** from five instrument classes:
 | Saxophone | 700 |
 | Violin | 700 |
 
-The audio clips were taken from the Kaggle dataset **Musical Instruments in Hybrid Acoustic Contexts**.
+The audio clips were taken from the Kaggle dataset **Musical Instruments in Hybrid Acoustic Contexts**. The dataset is not included in this repository because of its file size, but it can be downloaded from the Kaggle link in the References section.
 
 ## Experiment Setup
 
-CNN14 was used as the pretrained backbone, with its original AudioSet classification layer replaced by a new classifier for the five instrument classes. The experiments compare the following fine-tuning configurations:
+CNN14 was used as the pretrained backbone, with its original AudioSet classification layer replaced by a new classifier for the five instrument classes. The pipeline is implemented using the **PyTorch** deep learning framework. The experiments compare the following fine-tuning configurations:
 
 | Experiment | Fine-tuning strategy |
 |---|---|
@@ -30,11 +30,11 @@ CNN14 was used as the pretrained backbone, with its original AudioSet classifica
 | `P3_unfreeze_3` | Last 3 ConvBlocks + `fc1` + classifier |
 | `FF_finetune` | Full CNN14 fine-tuning |
 
-The pretrained model file **`Cnn14_mAP=0.431.pth`** is included in this repository and is used to initialize CNN14 before fine-tuning.
+The pretrained model file **`Cnn14_mAP=0.431.pth`** was used to initialize CNN14 before fine-tuning. It is not included in this repository, but it can be downloaded from the PANNs pretrained model archive linked in the References section.
 
 ## Environment
 
-The experiment was run on **Lightning.AI** using an **A100 GPU** in a Conda environment with **Python 3.12.11**. The full pipeline notebook completed in under one hour.
+The experiment was run in a **Lightning.AI Studio** environment. Lightning.AI is a cloud platform for developing and running machine learning workflows with managed compute resources. We used an **A100 GPU** in a Conda environment with **Python 3.12.11**, and the full pipeline notebook completed in under one hour.
 
 ## Results
 
@@ -67,13 +67,11 @@ The experiment was run on **Lightning.AI** using an **A100 GPU** in a Conda envi
 ## Repository Overview
 
 ```text
-.
-+-- README.md
-+-- instrument_classification_pipeline.ipynb
-+-- Cnn14_mAP=0.431.pth
-+-- dataset/
-+-- outputs/
-+-- plots/
+./
+├── outputs/
+├── plots/
+├── README.md
+└── instrument_classification_pipeline.ipynb
 ```
 
 ## References
